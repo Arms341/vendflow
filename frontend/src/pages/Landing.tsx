@@ -109,6 +109,30 @@ export default function Landing() {
         </div>
       </section>
 
+      {/* The card reader at the machine */}
+      <section className="bg-gradient-to-b from-white to-sky-50 py-16">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-2">
+          <div className="mx-auto w-full max-w-sm">
+            <img src="/screens/terminal.webp" alt="The VendFlow card reader showing cash and card prices for each bag of ice"
+                 loading="lazy" className="w-full rounded-2xl shadow-2xl" />
+          </div>
+          <div>
+            <p className="mb-2 text-sm font-semibold uppercase tracking-wider" style={{ color: BLUE }}>At the machine</p>
+            <h2 className="text-3xl font-bold">A card reader in every machine</h2>
+            <p className="mt-4 text-lg text-gray-600">
+              Customers pick a bag, tap their card and get their ice. The screen shows the cash and card price for every
+              slot, so nobody is surprised at the machine.
+            </p>
+            <ul className="mt-6 space-y-3 text-gray-700">
+              <li className="flex gap-3"><CreditCard size={20} className="mt-0.5 shrink-0" style={{ color: BLUE }} /> Tap, chip and phone wallets</li>
+              <li className="flex gap-3"><Activity size={20} className="mt-0.5 shrink-0" style={{ color: BLUE }} /> Change prices from the office and the machine updates by itself</li>
+              <li className="flex gap-3"><BarChart3 size={20} className="mt-0.5 shrink-0" style={{ color: BLUE }} /> Every sale and void shows up in VendFlow</li>
+              <li className="flex gap-3"><Users size={20} className="mt-0.5 shrink-0" style={{ color: BLUE }} /> Put your own rewards offer on the screen</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       {/* Screens */}
       <section id="screens" className="bg-gray-50 py-16">
         <div className="mx-auto max-w-6xl px-5">
