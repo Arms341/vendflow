@@ -2,6 +2,7 @@
 import { Navigate, useLocation } from 'react-router-dom';
 import { useAuth } from '@/contexts/AuthContext';
 import LoadingSpinner from './LoadingSpinner';
+import Landing from '@/pages/Landing';   // S220: the public home page at /
 
 interface Props { children: React.ReactNode }
 
@@ -12,6 +13,7 @@ export default function ProtectedRoute({ children }: Props) {
   if (isLoading) return <LoadingSpinner fullPage />;
 
   if (!isAuthenticated) {
+    if (location.pathname === '/') return <Landing />;   // S220: visitors see the home page, not the sign-in form
     return <Navigate to="/login" state={{ from: location }} replace />;
   }
 

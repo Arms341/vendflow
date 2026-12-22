@@ -50,6 +50,7 @@ export default function Login() {
 
         {/* Brand header */}
         <div className="text-center mb-8">
+          <a href="/" className="mb-4 inline-block text-sm text-gray-500 hover:text-gray-800">← VendFlow home</a>
           {company?.logo_url ? (
             <img src={company.logo_url} alt={company.company_name} className="h-12 mx-auto mb-3" />
           ) : (

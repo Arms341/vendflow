@@ -163,9 +163,9 @@ export default function Dashboard() {
               <CartesianGrid vertical={false} stroke="#F1F5F9" />
               <XAxis dataKey="day" tickLine={false} axisLine={false}
                      tick={{ fill: '#64748B', fontSize: 12 }} />
-              <YAxis tickLine={false} axisLine={false} width={56}
+              <YAxis tickLine={false} axisLine={false} width={64}
                      tick={{ fill: '#64748B', fontSize: 12 }}
-                     tickFormatter={(v) => fmtCurrency(v)} />
+                     tickFormatter={(v: number) => '$' + new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 1 }).format(v)} />
               <Tooltip
                 cursor={{ fill: '#F8FAFC' }}
                 formatter={(v: number) => [fmtCurrency(v), 'Net revenue']}
